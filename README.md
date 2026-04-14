@@ -1,18 +1,26 @@
-## Getting Started
+# QuizApp
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+A terminal-based quiz application built in Java.
 
-## Folder Structure
+## What it does
+- Loads questions dynamically from a text file
+- Tracks your score across multiple questions
+- Shows the correct answer when you get one wrong
+- Lets you add your own questions during the quiz — saved permanently to the file
+- Input validation on all prompts
+- Play again option after each round
 
-The workspace contains two folders by default, where:
+## How to run
+1. Clone the repository
+2. Open in VS Code with the Java Extension Pack installed
+3. Run `Main.java`
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## What I learned
+- Object-oriented programming — classes, encapsulation, inheritance
+- File I/O — reading and writing to text files
+- ArrayList for dynamic data storage
+- Exception handling with try/catch
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+## Built with
+- Java
+- VS Code
